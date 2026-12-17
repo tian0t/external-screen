@@ -1,0 +1,11 @@
+# macOS and Xcode user/build state
+.DS_Store
+DerivedData/
+build/
+*.xcuserstate
+xcuserdata/
+
+# Generated distribution artifacts
+Transfer/
+*.dmg
+*.zip

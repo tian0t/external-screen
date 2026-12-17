@@ -18,7 +18,3 @@ Run the installer from this directory:
 Or open `SecondScreen.xcodeproj` in Xcode and build the `SecondScreen` scheme.
 
 The app is not sandboxed because it calls system power management APIs. Changing power settings may require `sudo` authorization on the Mac where it runs. No credentials or local authorization rules are included in this repository.
-
-## Previews
-
-![Display animation preview](previews/ripple.gif)

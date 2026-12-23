@@ -1,4 +1,8 @@
-# SecondScreen
+<p align="center">
+  <img src="SecondScreen/Assets.xcassets/AppIcon.appiconset/icon_512x512.png" alt="SecondScreen app icon" width="180">
+</p>
+
+<h1 align="center">SecondScreen</h1>
 
 A macOS menu bar app for managing display sleep and power settings.
 

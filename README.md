@@ -4,6 +4,10 @@
 
 <h1 align="center">SecondScreen</h1>
 
+<p align="center">
+  <a href="https://github.com/tian0t/external-screen/raw/refs/heads/main/dist/SecondScreen.dmg">Download the macOS installer</a>
+</p>
+
 A macOS menu bar app for managing display sleep and power settings.
 
 ## Requirements
